@@ -34,7 +34,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <!-- Form Informasi Pembeli & Pengiriman -->
         <div class="lg:col-span-2">
-            <form id="checkoutForm" action="{{ route('checkout.beli') }}" method="POST">
+            <form id="checkoutForm" action="{{ route('checkout.proses') }}" method="POST">
                 @csrf
                 
                 <!-- Informasi Kontak -->
@@ -48,9 +48,9 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap *</label>
-                            <input type="text" name="nama_lengkap" required 
-                                   class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-                                   value="{{ old('nama_lengkap', auth()->user()->name ?? '') }}">
+                <input type="text" name="nama" required 
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    value="{{ old('nama', auth()->user()->name ?? '') }}">
                         </div>
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
@@ -60,9 +60,9 @@
                         </div>
                         <div class="md:col-span-2">
                             <label class="block text-sm font-medium text-gray-700 mb-1">Nomor Telepon *</label>
-                            <input type="tel" name="telepon" required 
-                                   class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-                                   placeholder="08xxxxxxxxx" value="{{ old('telepon') }}">
+                <input type="tel" name="no_hp" required 
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="08xxxxxxxxx" value="{{ old('no_hp') }}">
                         </div>
                     </div>
                 </div>

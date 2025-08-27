@@ -32,7 +32,7 @@
 
         <!-- Tombol Aksi -->
         <div class="flex flex-col sm:flex-row gap-3">
-            <a href="{{ route('produk.index') }}"
+            <a href="{{ route('produk') }}"
                 class="w-full bg-pink-500 hover:bg-pink-600 text-white py-2 px-4 rounded-lg font-medium transition">
                 Lanjut Belanja
             </a>
